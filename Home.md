@@ -1,3 +1,3 @@
 - 13
   - SCP
-  - Organization CloudTrail
+  - Organization CloudTrailの変更機能
