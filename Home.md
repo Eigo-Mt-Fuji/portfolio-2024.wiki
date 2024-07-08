@@ -1,3 +1,5 @@
 - 13
   - SCP
-  - Organization CloudTrailの変更機能
+    - 管理者権限をもつIAMユーザーであってもCloudTrailの変更ができないようにする
+  - Organization CloudTrailの統合機能
+    - 全AWSアカウントのCloudTrail有効化
