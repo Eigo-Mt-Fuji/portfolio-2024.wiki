@@ -1,5 +1,7 @@
-- 13
+- 11 - 20
   - SCP
     - 管理者権限をもつIAMユーザーであってもCloudTrailの変更ができないようにする
   - Organization CloudTrailの統合機能
     - 全AWSアカウントのCloudTrail有効化
+  - 一括請求
+    - 一元化して費用を可視にする。購買部門の管理要件
