@@ -1,5 +1,5 @@
 - 11 - 20
-  - SCP
+  - SCP https://docs.aws.amazon.com/ja_jp/organizations/latest/userguide/orgs_manage_policies_scps.html#scp-warning-testing-effect
     - 管理者権限をもつIAMユーザーであってもCloudTrailの変更ができないようにする
   - Organization CloudTrailの統合機能
     - 全AWSアカウントのCloudTrail有効化
