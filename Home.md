@@ -6,9 +6,11 @@
        - https://docs.aws.amazon.com/ja_jp/awscloudtrail/latest/userguide/creating-trail-organization.html
   - 一括請求
     - 一元化して費用を可視にする。購買部門の管理要件
-  - EC2専有インスタンスと専有ホスト
+      - https://docs.aws.amazon.com/ja_jp/awsaccountbilling/latest/aboutv2/con-bill-blended-rates.html
+  - [EC2専有インスタンスと専有ホスト](https://aws.amazon.com/jp/ec2/dedicated-hosts/)
     - ライセンスつきソフトを入れるハードウェアを固定するなら専有ホスト
-  - EBSのIOPS
+  - EBSのIOPS https://aws.amazon.com/jp/ebs/provisioned-iops/
     - インスタンスタイプと無関係？
   - AWS のSnow Family Snowmobile の活用
-    - ペタバイト（PB）クラスの大容量のデータを極力短期間に移行したい場合は、
+    - ペタバイト（PB）クラスの大容量のデータを極力短期間に移行したい場合は 
+      - https://www.google.com/amp/s/www.itmedia.co.jp/news/amp/2404/23/news093.html
