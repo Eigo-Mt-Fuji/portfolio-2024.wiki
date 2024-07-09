@@ -3,6 +3,7 @@
     - 管理者権限をもつIAMユーザーであってもCloudTrailの変更ができないようにする
   - Organization CloudTrailの統合機能
     - 全AWSアカウントのCloudTrail有効化
+       - https://docs.aws.amazon.com/ja_jp/awscloudtrail/latest/userguide/creating-trail-organization.html
   - 一括請求
     - 一元化して費用を可視にする。購買部門の管理要件
   - EC2専有インスタンスと専有ホスト
