@@ -7,6 +7,7 @@
     - S3 クロスリージョンレプリケーション
     - DynamoDB グローバルテーブル 別リージョンテーブルにレプリケーション
     - ゲートウェイエンドポイント
+  - KMS は、暗号化対象のファイルを受信し、受信したファイルを暗号化して返すような機能は持っていません
 - 11 - 20
   - SCP https://docs.aws.amazon.com/ja_jp/organizations/latest/userguide/orgs_manage_policies_scps.html#scp-warning-testing-effect
     - 管理者権限をもつIAMユーザーであってもCloudTrailの変更ができないようにする
