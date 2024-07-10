@@ -2,6 +2,7 @@
   - DynamoDB AssumeRoleWithWebIdentity,SAML
   - VPC CIDRブロック拡張
   - Route53 オンプレミス、ec2 host アプリケーションの可用性はで
+  - 無停止かつ追加料金なしでデプロイする方法が
 - 11 - 20
   - SCP https://docs.aws.amazon.com/ja_jp/organizations/latest/userguide/orgs_manage_policies_scps.html#scp-warning-testing-effect
     - 管理者権限をもつIAMユーザーであってもCloudTrailの変更ができないようにする
